@@ -18,7 +18,7 @@ O site de uma gráfica de São Luís, em produção. O cliente sobe um PDF, o na
 **[RagnaIdleHub](https://github.com/sxlvadev/RagnaIdleHub)**<br>
 Nasceu porque eu queria jogar com quatro contas sem abrir quatro navegadores. Virou um app desktop em Electron com sessões isoladas e três jeitos de organizar a tela.
 
-**[Traço Próprio](https://traco-proprio.vercel.app/)**<br>
+**[Portfólio](https://sxlvadev.vercel.app/)**<br>
 Meu site pessoal, com os projetos de código e de modelagem 3D no mesmo lugar.
 
 ### Agora
@@ -27,4 +27,4 @@ Estudando Python e dados, e construindo um sistema para controlar pedidos e praz
 
 ### Fala comigo
 
-[sxlvadev@gmail.com](mailto:sxlvadev@gmail.com) · [traco-proprio.vercel.app](https://traco-proprio.vercel.app/)
+[sxlvadev@gmail.com](mailto:sxlvadev@gmail.com) · [sxlvadev.vercel.app](https://sxlvadev.vercel.app/)
