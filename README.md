@@ -1,30 +1,37 @@
-<h2>Oi, eu sou o Matheus.</h2>
+## Matheus Silva Lima
 
-Programo de dia, imprimo em 3D de noite e de vez em quando faço as duas coisas ao mesmo tempo.
-
-Moro em São Luís (MA) e faço sites e sistemas para negócios reais: gráfica, loja, eu mesmo. Também sou dono da SixLabs3D, onde transformo filamento em chaveiro, organizador e peça de reposição. Muito do que programo começou como "isso aqui dava pra automatizar".
-
-Uso IA no dia a dia de desenvolvimento, do jeito que um bom dev usa qualquer ferramenta: rápido, mas lendo tudo que vai para produção.
+Desenvolvedor em São Luís (MA). Faço sites e sistemas web para negócios e toco a SixLabs3D, marca de impressão 3D.
 
 <p>
   <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,nodejs,supabase,electron,vue,git,vercel,python,blender&perline=12" alt="Tecnologias" />
 </p>
 
-### O que tem por aqui
+### Projetos
 
-**[Gráfica Kriar](https://github.com/sxlvadev/WebsiteKriar)**<br>
-O site de uma gráfica de São Luís, em produção. O cliente sobe um PDF, o navegador conta as páginas coloridas e em preto e branco e mostra quanto vai custar. Depois é só montar o pedido, que já sai pronto para o WhatsApp.
+- **[Gráfica Kriar](https://github.com/sxlvadev/WebsiteKriar)** — site em produção de uma gráfica. Lê o PDF enviado, conta páginas coloridas e P&B, calcula o orçamento e gera o pedido para o WhatsApp.
+- **[RagnaIdleHub](https://github.com/sxlvadev/RagnaIdleHub)** — app desktop em Electron para rodar várias contas com sessões isoladas e layouts de tela configuráveis.
+- **[Portfólio](https://sxlvadev.vercel.app/)** — projetos de programação e modelagem 3D.
 
-**[RagnaIdleHub](https://github.com/sxlvadev/RagnaIdleHub)**<br>
-Nasceu porque eu queria jogar com quatro contas sem abrir quatro navegadores. Virou um app desktop em Electron com sessões isoladas e três jeitos de organizar a tela.
+### Em andamento
 
-**[Portfólio](https://sxlvadev.vercel.app/)**<br>
-Meu site pessoal, com os projetos de código e de modelagem 3D no mesmo lugar.
+- Sistema de pedidos e prazos da SixLabs3D
+- Estudos de Python e dados
 
-### Agora
+### GitHub Analytics
 
-Estudando Python e dados, e construindo um sistema para controlar pedidos e prazos da SixLabs3D, porque a planilha já não dá conta.
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sxlvadev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=github_dark" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sxlvadev&layout=compact&hide_border=true&theme=github_dark" alt="Linguagens mais usadas" />
+</p>
 
-### Fala comigo
+<p>
+  <img src="https://streak-stats.demolab.com/?user=sxlvadev&hide_border=true&theme=github-dark-blue" alt="GitHub streak" />
+</p>
+
+<p>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sxlvadev&hide_border=true&theme=github-compact" alt="Gráfico de atividade" />
+</p>
+
+### Contato
 
 [sxlvadev@gmail.com](mailto:sxlvadev@gmail.com) · [sxlvadev.vercel.app](https://sxlvadev.vercel.app/)
