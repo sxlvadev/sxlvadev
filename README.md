@@ -20,16 +20,16 @@ Desenvolvedor em São Luís (MA). Faço sites e sistemas web para negócios e to
 ### GitHub Analytics
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sxlvadev&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=github_dark" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sxlvadev&layout=compact&hide_border=true&theme=github_dark" alt="Linguagens mais usadas" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sxlvadev&theme=github_dark" alt="Contribuições" />
+</p>
+
+<p>
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sxlvadev&theme=github_dark" alt="GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sxlvadev&theme=github_dark" alt="Linguagens mais usadas" />
 </p>
 
 <p>
   <img src="https://streak-stats.demolab.com/?user=sxlvadev&hide_border=true&theme=github-dark-blue" alt="GitHub streak" />
-</p>
-
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sxlvadev&hide_border=true&theme=github-compact" alt="Gráfico de atividade" />
 </p>
 
 ### Contato
